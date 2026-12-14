@@ -1,0 +1,10 @@
+.env
+.env.local
+__pycache__/
+.pytest_cache/
+*.pyc
+*.db
+.next/
+node_modules/
+.dart_tool/
+build/
