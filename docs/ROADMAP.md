@@ -1,16 +1,24 @@
-# Roadmap
-## Done in alpha
+# CreatorFlow roadmap
+
+## Implemented
+- Next.js web creator dashboard
+- Flutter mobile project list + create (Dart layer)
 - Persistent project and script records
-- Next.js web creator workspace
-- Flutter mobile UI scaffold
-- Manual scripts and optional Ollama generation
-- Approval and reopen endpoints
-- API test suite
-## Planned
-1. Accounts, workspace isolation and Alembic migrations
-2. Async job queue and progress monitoring
-3. Licensed stock asset ingestion, Hindi TTS, captions
-4. FFmpeg-based video rendering and preview
-5. YouTube OAuth and compliant uploading
-6. Flutter API integration and notifications
-7. Analytics, credit metering, billing and security hardening
+- Ollama script generation (optional)
+- Human approval gate
+- Real MP4 slide rendering with FFmpeg + Pillow
+- Optional offline espeak-ng narration
+- Render status and download URLs
+- API testing and GitHub CI
+
+## Next
+1. Authentication, refresh tokens, RBAC and workspace tenancy
+2. Alembic migrations; durable queue with Valkey and Celery
+3. Hindi-quality licensed TTS, source-backed research, stock media
+4. Scene editing, visual templates, captions, licensed music
+5. YouTube OAuth and publisher with compliance reviews
+6. Flutter app video previews, approvals, notifications and native projects
+7. Analytics, reusable workflow templates, usage quotas
+8. Billing, audit logs, monitoring, backups, production hardening
+
+No unsupported auto-posting or account automation should be implemented.

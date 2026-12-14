@@ -171,3 +171,7 @@ def reopen(pid: UUID):
         p.status = "review"
         session.commit()
         return as_project(p)
+
+# Import after shared models have been defined. This registers render routes.
+from app.render_routes import router as render_router
+app.include_router(render_router)
